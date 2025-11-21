@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{012211DA-5E2E-74C8-850D-3919FFD445D3}|FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\frontendweb.esproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{012211DA-5E2E-74C8-850D-3919FFD445D3}|FrontendWeb.esproj|solutionrelative:frontendweb.esproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012211DA-5E2E-74C8-850D-3919FFD445D3}|FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{012211DA-5E2E-74C8-850D-3919FFD445D3}|FrontendWeb.esproj|solutionrelative:vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrontendWeb.esproj.user",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\FrontendWeb.esproj.user",
+              "RelativeDocumentMoniker": "FrontendWeb.esproj.user",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\FrontendWeb.esproj.user",
+              "RelativeToolTip": "FrontendWeb.esproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-11-21T02:16:47.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\vite.config.js",
+              "RelativeDocumentMoniker": "vite.config.js",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\vite.config.js",
+              "RelativeToolTip": "vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-21T02:16:20.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

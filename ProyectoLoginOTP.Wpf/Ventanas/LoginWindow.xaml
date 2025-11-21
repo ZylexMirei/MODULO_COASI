@@ -1,0 +1,48 @@
+﻿<Window x:Class="ProyectoLoginOTP.Wpf.Ventanas.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Inicio de Sesión" Height="450" Width="350"
+        Background="#FFF" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="LOGIN" 
+                   FontSize="28" FontWeight="Bold" 
+                   Foreground="#FF9008" 
+                   HorizontalAlignment="Center" Margin="0,20,0,20"/>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" Margin="20">
+            <TextBlock Text="Usuario" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtUsuario" Margin="0,5,0,10" Padding="10"/>
+
+            <TextBlock Text="Contraseña" FontWeight="Bold" Foreground="Black"/>
+            <PasswordBox x:Name="txtPassword" Margin="0,5,0,15" Padding="10"/>
+
+            <Button Content="Iniciar Sesión"
+                    Click="BtnLogin_Click"
+                    Background="#FF9008"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Height="40"
+                    BorderThickness="0"
+                    Cursor="Hand"/>
+
+            <!-- Recuperación siempre disponible en Login -->
+            <Button Content="¿Olvidaste tu contraseña? Recuperar"
+                    Click="BtnRecuperar_Click"
+                    Background="Transparent"
+                    Foreground="#FF9008"
+                    BorderThickness="0"
+                    Margin="0,10,0,0"
+                    Cursor="Hand"/>
+        </StackPanel>
+
+        <TextBlock Text="Proyecto Segundo Semestre" 
+                   Grid.Row="2" HorizontalAlignment="Center" 
+                   Foreground="Black" Margin="0,10,0,0"/>
+    </Grid>
+</Window>

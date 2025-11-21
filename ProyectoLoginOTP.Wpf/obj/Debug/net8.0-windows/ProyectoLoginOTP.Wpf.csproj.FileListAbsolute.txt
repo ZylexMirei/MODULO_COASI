@@ -1,0 +1,384 @@
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.exe
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.deps.json
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.runtimeconfig.json
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.AssemblyReference.cache
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\App.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.cache
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.lref
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.g.resources
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.GeneratedMSBuildEditorConfig.editorconfig
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfoInputs.cache
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfo.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.CoreCompileInputs.cache
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Proyecto.AB747890.Up2Date
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\refint\ProyectoLoginOTP.Wpf.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.genruntimeconfig.cache
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ref\ProyectoLoginOTP.Wpf.dll
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.baml
+D:\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.g.cs
+D:\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.exe
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.deps.json
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.runtimeconfig.json
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.AssemblyReference.cache
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.cache
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.lref
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.g.resources
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfoInputs.cache
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfo.cs
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.CoreCompileInputs.cache
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Proyecto.AB747890.Up2Date
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\refint\ProyectoLoginOTP.Wpf.dll
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.genruntimeconfig.cache
+C:\Users\DELL LATITUDE 3590\Downloads\LoginProgra (5)\LoginProgra\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ref\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.exe
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.deps.json
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.runtimeconfig.json
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.AssemblyReference.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.lref
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.g.resources
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfoInputs.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfo.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.CoreCompileInputs.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Proyecto.AB747890.Up2Date
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\refint\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.genruntimeconfig.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\UNIDO CONTROL DE ASISTENCIA\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ref\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.exe
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.deps.json
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.runtimeconfig.json
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\Newtonsoft.Json.Bson.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.AssemblyReference.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\AdminWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\BienvenidaWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\CambioPasswordWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\ControlAsistenciaWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DirectorWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\DocenteWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\LoginWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\OtpWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RecuperacionWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Ventanas\RegisterWindow.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf_MarkupCompile.lref
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.g.resources
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfoInputs.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.AssemblyInfo.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.csproj.CoreCompileInputs.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\Proyecto.AB747890.Up2Date
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\refint\ProyectoLoginOTP.Wpf.dll
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.pdb
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ProyectoLoginOTP.Wpf.genruntimeconfig.cache
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\ref\ProyectoLoginOTP.Wpf.dll

@@ -1,0 +1,212 @@
+﻿using System;
+using System.Windows;
+using ProyectoLoginOTP.Wpf.Services;
+using Newtonsoft.Json;
+using System.Net.Http;
+using System.Diagnostics;
+using System.IO;
+using System.Threading.Tasks;
+
+namespace ProyectoLoginOTP.Wpf.Ventanas
+{
+    public partial class LoginWindow : Window
+    {
+        private readonly ApiClient _api = new ApiClient("http://localhost:5173/api");
+
+        public LoginWindow()
+        {
+            InitializeComponent();
+        }
+
+        private async void BtnLogin_Click(object sender, RoutedEventArgs e)
+        {
+            var username = txtUsuario.Text?.Trim();
+            var password = txtPassword.Password;
+
+            if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
+            {
+                MessageBox.Show("Ingrese usuario y contraseña", "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            try
+            {
+                var resp = await _api.LoginAsync(username, password);
+                if (resp == null || !resp.Success)
+                {
+                    MessageBox.Show(resp?.Mensaje ?? "Error en el login", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+               
+                if (resp.RequiereCambioPassword)
+                {
+                    
+                    var cambioPasswordWindow = new CambioPasswordWindow(resp.Username);
+                    var resultado = cambioPasswordWindow.ShowDialog();
+
+                    
+                    if (resultado != true)
+                    {
+                        MessageBox.Show("Debes cambiar tu contraseña para continuar", "Cambio Requerido",
+                                      MessageBoxButton.OK, MessageBoxImage.Warning);
+                        return;
+                    }
+
+                 
+                    MessageBox.Show("✅ Contraseña cambiada exitosamente. Por favor, inicia sesión nuevamente con tu nueva contraseña.",
+                                  "Contraseña Actualizada", MessageBoxButton.OK, MessageBoxImage.Information);
+                    txtPassword.Clear();
+                    txtPassword.Focus();
+                    return;
+                }
+
+              
+                var roleNormalized = (resp?.Rol ?? "docente").Trim().ToLowerInvariant();
+                roleNormalized = roleNormalized.Replace(" ", "").Replace("-", "").Replace("_", "");
+
+                switch (roleNormalized)
+                {
+                    case "admin":
+                        new AdminWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+                    // Abrir frontend web para roles de control ("control" y "controlasistencia" y variantes)
+                    case "control":
+                    case "controlasistencia":
+                    case "controlasist":
+                    case "controlasistenciawindow":
+                        {
+                            var frontendUrl = "http://localhost:5173/bien"; // ruta de éxito
+                            var frontendBase = "http://localhost:5173";
+
+                            try
+                            {
+                                using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(2) };
+                                var getResp = await http.GetAsync(frontendBase);
+                                if (getResp.IsSuccessStatusCode)
+                                {
+                                    OpenBrowser(frontendUrl);
+                                }
+                                else
+                                {
+                                    var started = TryStartFrontendDevServerAndOpen(frontendUrl);
+                                    if (!started)
+                                    {
+                                        MessageBox.Show($"El frontend no está disponible en {frontendBase}. Inicia el frontend con 'npm run dev' en su carpeta.", "Frontend no disponible", MessageBoxButton.OK, MessageBoxImage.Warning);
+                                    }
+                                }
+                            }
+                            catch
+                            {
+                                var started = TryStartFrontendDevServerAndOpen(frontendUrl);
+                                if (!started)
+                                {
+                                    MessageBox.Show($"No se pudo iniciar o conectar con el frontend. Inicia manualmente el frontend con 'npm run dev' en su carpeta y vuelve a intentarlo.", "Frontend no disponible", MessageBoxButton.OK, MessageBoxImage.Warning);
+                                }
+                            }
+
+                            break;
+                        }
+                    case "docente":
+                        new DocenteWindow(resp.Username, resp.Rol).Show();
+                        break;
+                    default:
+                        new BienvenidaWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+                }
+
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error de conexión: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private static void OpenBrowser(string url)
+        {
+            try
+            {
+                var psi = new ProcessStartInfo
+                {
+                    FileName = url,
+                    UseShellExecute = true
+                };
+                Process.Start(psi);
+            }
+            catch
+            {
+                // ignorar errores de abrir navegador
+            }
+        }
+
+        private static bool TryStartFrontendDevServerAndOpen(string frontendUrl)
+        {
+            try
+            {
+                var baseDir = AppDomain.CurrentDomain.BaseDirectory;
+                var probable = Path.Combine(baseDir, "..", "..", "..", "WEB DE CONTROL DE ASISTENCIA", "frontpeticion");
+                var frontendDir = Path.GetFullPath(probable);
+
+                if (!Directory.Exists(frontendDir))
+                {
+                    return false;
+                }
+
+                var startInfo = new ProcessStartInfo
+                {
+                    FileName = "cmd.exe",
+                    Arguments = "/c npm run dev",
+                    WorkingDirectory = frontendDir,
+                    UseShellExecute = false,
+                    CreateNoWindow = true
+                };
+
+                Process? proc = null;
+                try
+                {
+                    proc = Process.Start(startInfo);
+                }
+                catch
+                {
+                    return false;
+                }
+
+                Task.Run(async () =>
+                {
+                    using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(2) };
+                    var maxWaitSeconds = 30;
+                    for (int i = 0; i < maxWaitSeconds; i++)
+                    {
+                        try
+                        {
+                            var resp = await http.GetAsync(new Uri(new Uri(frontendUrl).GetLeftPart(UriPartial.Authority)));
+                            if (resp.IsSuccessStatusCode)
+                            {
+                                OpenBrowser(frontendUrl);
+                                return;
+                            }
+                        }
+                        catch
+                        {
+                        }
+
+                        await Task.Delay(1000);
+                    }
+                });
+
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        private void BtnRecuperar_Click(object sender, RoutedEventArgs e)
+        {
+            var recWindow = new RecuperacionWindow();
+            recWindow.ShowDialog();
+        }
+    }
+}

@@ -1,0 +1,42 @@
+﻿<Window x:Class="ProyectoLoginOTP.Wpf.Ventanas.RecuperacionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Recuperar Contraseña" Height="460" Width="420"
+        Background="#FFF" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="RECUPERAR CONTRASEÑA" 
+                   FontSize="22" FontWeight="Bold" 
+                   Foreground="#FF9008" 
+                   HorizontalAlignment="Center" Margin="0,10,0,20"/>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Top" Margin="10">
+            <TextBlock Text="Email registrado" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtEmailRec" Margin="0,5,0,10" Padding="10"/>
+
+            <Button Content="Enviar código de recuperación"
+                    x:Name="btnEnviarOtpRec"
+                    Click="BtnEnviarOtpRec_Click"
+                    Background="#FF9008" Foreground="White"
+                    Height="36" BorderThickness="0" Cursor="Hand"/>
+
+            <Separator Margin="0,15,0,15"/>
+
+            <TextBlock Text="Código (OTP)" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtOtpRec" Margin="0,5,0,10" Padding="10"/>
+
+            <TextBlock Text="Nueva contraseña" FontWeight="Bold" Foreground="Black"/>
+            <PasswordBox x:Name="txtNewPasswordRec" Margin="0,5,0,10" Padding="10"/>
+
+            <Button Content="Verificar código y cambiar contraseña"
+                    x:Name="btnVerificarYReset"
+                    Click="BtnVerificarYReset_Click"
+                    Background="#FF6B35" Foreground="White"
+                    Height="38" BorderThickness="0" Cursor="Hand" Margin="0,8,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

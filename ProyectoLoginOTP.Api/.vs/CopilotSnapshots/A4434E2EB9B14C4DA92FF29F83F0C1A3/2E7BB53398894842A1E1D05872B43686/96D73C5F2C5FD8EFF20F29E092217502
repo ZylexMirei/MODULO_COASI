@@ -1,0 +1,15 @@
+﻿import { createRouter, createWebHistory } from 'vue-router'
+import RegistroRecuperatorio from '../components/RegistroRecuperatorio.vue'
+import HistorialPage from '../components/HistorialPage.vue'
+
+const routes = [
+  { path: '/', name: 'Registro', component: RegistroRecuperatorio },
+  { path: '/historial', name: 'Historial', component: HistorialPage }
+]
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes
+})
+
+export default router

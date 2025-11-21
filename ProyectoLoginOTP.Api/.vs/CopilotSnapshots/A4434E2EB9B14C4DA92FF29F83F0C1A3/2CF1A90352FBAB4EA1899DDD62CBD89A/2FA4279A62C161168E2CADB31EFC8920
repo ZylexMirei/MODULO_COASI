@@ -1,0 +1,116 @@
+﻿using System;
+using System.Windows;
+using ProyectoLoginOTP.Wpf.Services;
+using Newtonsoft.Json;
+
+namespace ProyectoLoginOTP.Wpf.Ventanas
+{
+    public partial class LoginWindow : Window
+    {
+        private readonly ApiClient _api = new ApiClient("http://localhost:5173/api");
+
+        public LoginWindow()
+        {
+            InitializeComponent();
+        }
+
+        private async void BtnLogin_Click(object sender, RoutedEventArgs e)
+        {
+            var username = txtUsuario.Text?.Trim();
+            var password = txtPassword.Password;
+
+            if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
+            {
+                MessageBox.Show("Ingrese usuario y contraseña", "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            try
+            {
+                var resp = await _api.LoginAsync(username, password);
+                if (resp == null || !resp.Success)
+                {
+                    MessageBox.Show(resp?.Mensaje ?? "Error en el login", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+               
+                if (resp.RequiereCambioPassword)
+                {
+                    
+                    var cambioPasswordWindow = new CambioPasswordWindow(resp.Username);
+                    var resultado = cambioPasswordWindow.ShowDialog();
+
+                    
+                    if (resultado != true)
+                    {
+                        MessageBox.Show("Debes cambiar tu contraseña para continuar", "Cambio Requerido",
+                                      MessageBoxButton.OK, MessageBoxImage.Warning);
+                        return;
+                    }
+
+                 
+                    MessageBox.Show("✅ Contraseña cambiada exitosamente. Por favor, inicia sesión nuevamente con tu nueva contraseña.",
+                                  "Contraseña Actualizada", MessageBoxButton.OK, MessageBoxImage.Information);
+                    txtPassword.Clear();
+                    txtPassword.Focus();
+                    return;
+                }
+
+              
+                var roleNormalized = (resp?.Rol ?? "docente").Trim().ToLowerInvariant();
+                roleNormalized = roleNormalized.Replace(" ", "").Replace("-", "").Replace("_", "");
+
+                switch (roleNormalized)
+                {
+                    case "admin":
+                        new AdminWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+                    case "control":
+                        try
+                        {
+                            // Abrir el frontend web en el navegador predeterminado SOLO cuando el rol sea exactamente "control"
+                            var frontendUrl = "http://localhost:5173";
+                            var psi = new System.Diagnostics.ProcessStartInfo
+                            {
+                                FileName = frontendUrl,
+                                UseShellExecute = true
+                            };
+                            System.Diagnostics.Process.Start(psi);
+                        }
+                        catch (Exception ex)
+                        {
+                            MessageBox.Show($"No se pudo abrir el frontend web: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                            // Si se desea, se puede abrir la ventana WPF como fallback:
+                            // new ControlAsistenciaWindow(resp.Nombre).Show();
+                        }
+                        break;
+                    case "controlasistencia":
+                    case "controlasist":
+                    case "controlasistenciawindow":
+                        // Para otras variantes del rol "control" abrimos la ventana WPF de control de asistencia
+                        new ControlAsistenciaWindow(resp.Nombre).Show();
+                        break;
+                    case "docente":
+                        new DocenteWindow(resp.Username, resp.Rol).Show();
+                        break;
+                    default:
+                        new BienvenidaWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+                }
+
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error de conexión: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void BtnRecuperar_Click(object sender, RoutedEventArgs e)
+        {
+            var recWindow = new RecuperacionWindow();
+            recWindow.ShowDialog();
+        }
+    }
+}

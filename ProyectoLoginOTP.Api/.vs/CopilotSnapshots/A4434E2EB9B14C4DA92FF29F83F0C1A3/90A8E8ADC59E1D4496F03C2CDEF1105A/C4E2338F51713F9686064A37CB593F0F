@@ -1,0 +1,301 @@
+﻿using System;
+using System.Windows;
+using ProyectoLoginOTP.Wpf.Services;
+using Newtonsoft.Json;
+using System.Net.Http;
+using System.Diagnostics;
+using System.IO;
+using System.Threading.Tasks;
+
+namespace ProyectoLoginOTP.Wpf.Ventanas
+{
+    public partial class LoginWindow : Window
+    {
+        // Use API port 7158 (API project)
+        private readonly ApiClient _api = new ApiClient("http://localhost:7158/api");
+
+        public LoginWindow()
+        {
+            InitializeComponent();
+        }
+
+        private async void BtnLogin_Click(object sender, RoutedEventArgs e)
+        {
+            var username = txtUsuario.Text?.Trim();
+            var password = txtPassword.Password;
+
+            if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
+            {
+                MessageBox.Show("Ingrese usuario y contraseña", "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            try
+            {
+                var resp = await _api.LoginAsync(username, password);
+                if (resp == null || !resp.Success)
+                {
+                    MessageBox.Show(resp?.Mensaje ?? "Error en el login", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
+
+                if (resp.RequiereCambioPassword)
+                {
+                    var cambioPasswordWindow = new CambioPasswordWindow(resp.Username);
+                    var resultado = cambioPasswordWindow.ShowDialog();
+
+                    if (resultado != true)
+                    {
+                        MessageBox.Show("Debes cambiar tu contraseña para continuar", "Cambio Requerido",
+                                      MessageBoxButton.OK, MessageBoxImage.Warning);
+                        return;
+                    }
+
+                    MessageBox.Show("✅ Contraseña cambiada exitosamente. Por favor, inicia sesión nuevamente con tu nueva contraseña.",
+                                  "Contraseña Actualizada", MessageBoxButton.OK, MessageBoxImage.Information);
+                    txtPassword.Clear();
+                    txtPassword.Focus();
+                    return;
+                }
+
+                var roleNormalized = (resp?.Rol ?? "docente").Trim().ToLowerInvariant();
+                roleNormalized = roleNormalized.Replace(" ", "").Replace("-", "").Replace("_", "");
+                // Agregado para permitir variaciones adicionales en el nombre del rol
+                roleNormalized = roleNormalized.Replace("controlasistenciawindow", "controlasistencia")
+                                               .Replace("controlasist", "controlasistencia");
+
+                switch (roleNormalized)
+                {
+                    case "admin":
+                        new AdminWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+
+                    case "control":
+                    case "controlasistencia":
+                        {
+                            var frontendUrl = "http://localhost:5173/bien"; // ruta de éxito
+                            var frontendBase = "http://localhost:5173";
+
+                            try
+                            {
+                                using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(2) };
+                                var getResp = await http.GetAsync(frontendBase);
+                                if (getResp.IsSuccessStatusCode)
+                                {
+                                    OpenBrowser(frontendUrl);
+                                }
+                                else
+                                {
+                                    var started = TryStartFrontendDevServerAndOpen(frontendUrl);
+                                    if (!started)
+                                    {
+                                        MessageBox.Show($"No se pudo localizar la carpeta del frontend o iniciar el servidor. Asegúrate de que el proyecto FrontendWeb esté junto a la solución y contiene package.json.", "Frontend no disponible", MessageBoxButton.OK, MessageBoxImage.Warning);
+                                    }
+                                }
+                            }
+                            catch
+                            {
+                                var started = TryStartFrontendDevServerAndOpen(frontendUrl);
+                                if (!started)
+                                {
+                                    MessageBox.Show($"No se pudo iniciar o conectar con el frontend. Asegúrate de que Node.js esté instalado y que el proyecto FrontendWeb exista en la solución.", "Frontend no disponible", MessageBoxButton.OK, MessageBoxImage.Warning);
+                                }
+                            }
+
+                            break;
+                        }
+
+                    case "docente":
+                        new DocenteWindow(resp.Username, resp.Rol).Show();
+                        break;
+                    default:
+                        new BienvenidaWindow(resp.Nombre, resp.Rol).Show();
+                        break;
+                }
+
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error de conexión: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private static void OpenBrowser(string url)
+        {
+            try
+            {
+                var psi = new ProcessStartInfo
+                {
+                    FileName = url,
+                    UseShellExecute = true
+                };
+                Process.Start(psi);
+            }
+            catch
+            {
+                // ignorar errores de abrir navegador
+            }
+        }
+
+        private static bool TryStartFrontendDevServerAndOpen(string frontendUrl)
+        {
+            try
+            {
+                // Buscar dinámicamente la carpeta FrontendWeb (o cualquier carpeta con package.json y script dev)
+                var frontendDir = FindFrontendDirectory("FrontendWeb") ?? FindFrontendDirectory("frontpeticion") ?? FindAnyFrontendByPackageJson();
+                if (frontendDir == null)
+                {
+                    return false;
+                }
+
+                var packageJson = Path.Combine(frontendDir, "package.json");
+                if (!File.Exists(packageJson))
+                {
+                    return false;
+                }
+
+                var startInfo = new ProcessStartInfo
+                {
+                    FileName = "cmd.exe",
+                    Arguments = "/c npm run dev",
+                    WorkingDirectory = frontendDir,
+                    UseShellExecute = false,
+                    CreateNoWindow = true
+                };
+
+                Process? proc = null;
+                try
+                {
+                    proc = Process.Start(startInfo);
+                }
+                catch
+                {
+                    return false;
+                }
+
+                // Esperar en background a que el servidor responda y abrir la URL cuando esté disponible
+                Task.Run(async () =>
+                {
+                    using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(2) };
+                    var maxWaitSeconds = 30;
+                    var baseUri = new Uri(new Uri(frontendUrl).GetLeftPart(UriPartial.Authority));
+                    for (int i = 0; i < maxWaitSeconds; i++)
+                    {
+                        try
+                        {
+                            var resp = await http.GetAsync(baseUri);
+                            if (resp.IsSuccessStatusCode)
+                            {
+                                OpenBrowser(frontendUrl);
+                                return;
+                            }
+                        }
+                        catch
+                        {
+                        }
+
+                        await Task.Delay(1000);
+                    }
+                });
+
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        private static string? FindFrontendDirectory(string folderName)
+        {
+            try
+            {
+                var baseDir = AppDomain.CurrentDomain.BaseDirectory;
+                var dir = new DirectoryInfo(baseDir);
+
+                // Subir hasta 8 niveles buscando una carpeta que contenga folderName
+                for (int i = 0; i < 8 && dir != null; i++)
+                {
+                    var candidate = Path.Combine(dir.FullName, folderName);
+                    if (Directory.Exists(candidate))
+                    {
+                        return Path.GetFullPath(candidate);
+                    }
+
+                    var candidateLower = Path.Combine(dir.FullName, folderName.ToLowerInvariant());
+                    if (Directory.Exists(candidateLower))
+                    {
+                        return Path.GetFullPath(candidateLower);
+                    }
+
+                    // También buscar carpeta en el mismo nivel que el directorio actual (siblings)
+                    foreach (var sibling in dir.Parent?.GetDirectories() ?? Array.Empty<DirectoryInfo>())
+                    {
+                        var sibPath = Path.Combine(sibling.FullName, folderName);
+                        if (Directory.Exists(sibPath)) return Path.GetFullPath(sibPath);
+                    }
+
+                    dir = dir.Parent;
+                }
+
+                return null;
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        private static string? FindAnyFrontendByPackageJson()
+        {
+            try
+            {
+                var baseDir = AppDomain.CurrentDomain.BaseDirectory;
+                var dir = new DirectoryInfo(baseDir);
+
+                // Buscar hacia arriba unos niveles y luego buscar package.json archivos en subdirectorios
+                for (int up = 0; up < 6 && dir != null; up++)
+                {
+                    var root = dir.FullName;
+                    try
+                    {
+                        foreach (var file in Directory.EnumerateFiles(root, "package.json", SearchOption.AllDirectories))
+                        {
+                            try
+                            {
+                                var content = File.ReadAllText(file);
+                                if ((content.Contains("\"dev\"") && content.Contains("vite")) || content.Contains("vite.config"))
+                                {
+                                    return Path.GetDirectoryName(file);
+                                }
+                            }
+                            catch
+                            {
+                                // ignorar
+                            }
+                        }
+                    }
+                    catch
+                    {
+                        // ignorar permisos
+                    }
+
+                    dir = dir.Parent;
+                }
+
+                return null;
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        private void BtnRecuperar_Click(object sender, RoutedEventArgs e)
+        {
+            var recWindow = new RecuperacionWindow();
+            recWindow.ShowDialog();
+        }
+    }
+}

@@ -1,0 +1,163 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using ProyectoLoginOTP.Api.Data;
+using ProyectoLoginOTP.Api.Models;
+using ProyectoLoginOTP.Api.Services;
+using System.Security.Cryptography;
+using System.Text;
+using Microsoft.AspNetCore.Identity;
+
+// DTOs
+public class LoginRequest
+{
+    public string Username { get; set; } = string.Empty;
+    public string Password { get; set; } = string.Empty;
+}
+
+public class UsuarioRegistroRequest
+{
+    public string NombreCompleto { get; set; } = string.Empty;
+    public string Username { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    // Cambiado el nombre del campo en DTO no es obligatorio, pero aquí se asume que contiene la contraseña en claro
+    public string PasswordHash { get; set; } = string.Empty;
+    public bool Activo { get; set; } = true;
+    public string Rol { get; set; } = "docente";
+}
+
+public class ResetPasswordRequest
+{
+    public string Email { get; set; } = string.Empty;
+    public string Otp { get; set; } = string.Empty;
+    public string NewPassword { get; set; } = string.Empty;
+}
+
+public class VerifyOtpRequest
+{
+    public string Email { get; set; } = string.Empty;
+    public string Otp { get; set; } = string.Empty;
+}
+
+public class EnviarOtpRequest
+{
+    public string Email { get; set; } = string.Empty;
+}
+
+public class UsuarioView
+{
+    public int Id { get; set; }
+    public string NombreCompleto { get; set; } = string.Empty;
+    public string Username { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public string Rol { get; set; } = "docente";
+    public bool Activo { get; set; }
+    public DateTime? FechaCreacion { get; set; }
+    public DateTime? FechaActualizacion { get; set; }
+}
+
+public class UpdateUserRequest
+{
+    public string? NombreCompleto { get; set; }
+    public string? Rol { get; set; }
+    public bool? Activo { get; set; }
+}
+
+// NUEVOS DTOs PARA CONTRASEÑA TEMPORAL
+public class UsuarioRegistroAdminRequest
+{
+    public string NombreCompleto { get; set; } = string.Empty;
+    public string Username { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public string Rol { get; set; } = "docente";
+}
+
+public class CambiarPasswordRequest
+{
+    public string Username { get; set; } = string.Empty;
+    public string PasswordActual { get; set; } = string.Empty;
+    public string PasswordNueva { get; set; } = string.Empty;
+}
+
+[ApiController]
+[Route("api/[controller]")]
+public class UsuariosController : ControllerBase
+{
+    private readonly AppDbContext _context;
+    private readonly OtpService _otpService;
+    private readonly EmailService _emailService;
+    private readonly JwtService _jwtService;
+
+    public UsuariosController(AppDbContext context, OtpService otpService, EmailService emailService, JwtService jwtService)
+    {
+        _context = context;
+        _otpService = otpService;
+        _emailService = emailService;
+        _jwtService = jwtService;
+    }
+
+    // POST api/Usuarios/login
+    [HttpPost("login")]
+    public async Task<IActionResult> Login([FromBody] LoginRequest request)
+    {
+        try
+        {
+            if (request == null) return BadRequest("Datos requeridos");
+
+            var usuario = await _context.Usuarios
+                .FirstOrDefaultAsync(u => u.Username == request.Username && u.Activo);
+
+            if (usuario == null)
+                return Unauthorized("Usuario no encontrado");
+
+            var passwordHasher = new PasswordHasher<Usuario>();
+            var verifyResult = PasswordVerificationResult.Failed;
+            try
+            {
+                verifyResult = passwordHasher.VerifyHashedPassword(usuario, usuario.PasswordHash, request.Password);
+            }
+            catch
+            {
+                verifyResult = PasswordVerificationResult.Failed;
+            }
+
+            bool passwordValido = verifyResult != PasswordVerificationResult.Failed;
+
+            if (!passwordValido)
+            {
+                if (VerifyPasswordLegacy(request.Password, usuario.PasswordHash))
+                {
+                    usuario.PasswordHash = passwordHasher.HashPassword(usuario, request.Password);
+                    usuario.FechaActualizacion = DateTime.UtcNow;
+                    _context.Update(usuario);
+                    await _context.SaveChangesAsync();
+                    passwordValido = true;
+                }
+            }
+
+            if (!passwordValido)
+                return Unauthorized("Contraseña incorrecta");
+
+            // Generar y enviar OTP siempre que el login sea exitoso
+            try
+            {
+                var otp = _otpService.GenerateOtp(usuario.Email ?? usuario.Username);
+                _email_service.SendOtpEmail(usuario.Email, otp);
+            }
+            catch (Exception ex)
+            {
+                // No fallar el login por problemas de envío de email, pero loguear
+                Console.WriteLine($"Error enviando OTP en login: {ex.Message}");
+            }
+
+            // Verificar si requiere cambio de contraseña
+            if (usuario.RequiereCambioPassword)
+            {
+                return Ok(new
+                {
+                    success = true,
+                    message = "Login exitoso - Requiere cambio de contraseña",
+                    username = usuario.Username,
+                    email = usuario.Email,
+                    role = usuario.Rol,
+                    nombre = usuario.NombreCompleto,
+                    req

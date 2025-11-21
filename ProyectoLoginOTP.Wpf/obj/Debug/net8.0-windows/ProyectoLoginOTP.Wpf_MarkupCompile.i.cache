@@ -1,0 +1,20 @@
+﻿ProyectoLoginOTP.Wpf
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\obj\Debug\net8.0-windows\
+ProyectoLoginOTP.Wpf
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Stephanie\OneDrive\Escritorio\Programación\VISUAL STUDIO\pruebita\MODULO_COASI\ProyectoLoginOTP.Wpf\App.xaml
+111843815376
+
+26352306771
+220-1357904139
+MainWindow.xaml;Ventanas\AdminWindow.xaml;Ventanas\BienvenidaWindow.xaml;Ventanas\CambioPasswordWindow.xaml;Ventanas\ControlAsistenciaWindow.xaml;Ventanas\DirectorWindow.xaml;Ventanas\DocenteWindow.xaml;Ventanas\LoginWindow.xaml;Ventanas\OtpWindow.xaml;Ventanas\RecuperacionWindow.xaml;Ventanas\RegisterWindow.xaml;
+
+False
+

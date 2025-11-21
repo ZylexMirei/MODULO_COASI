@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ProyectoLoginOTP.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

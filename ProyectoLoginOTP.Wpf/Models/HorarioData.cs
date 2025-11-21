@@ -1,0 +1,141 @@
+﻿using System.Collections.Generic;
+
+namespace ProyectoLoginOTP.Wpf.Models
+{
+    public static class HorarioData
+    {
+        public static List<Horario> GetHorariosCompletos()
+        {
+            return new List<Horario>
+
+            { 
+                // ========== LUNES ==========
+                new Horario { Id = 1, Dia = "Lunes", Hora = "07:30-10:00", Asignatura = "Física I", Codigo = "FIS-111 (C)", Paralelo = 1, Aula = "607/Cap.50", Docente = "Alejandra Aylin Vargas Gomez", Semestre = "1" },
+                new Horario { Id = 2, Dia = "Lunes", Hora = "07:30-10:00", Asignatura = "Base de Datos II", Codigo = "BDA-312 (P)", Paralelo = 1, Aula = "LAB3/Cap.30", Docente = "Sharon Lizbeth Castellon Tito", Semestre = "3" },
+                new Horario { Id = 3, Dia = "Lunes", Hora = "07:30-10:00", Asignatura = "Base de Datos II", Codigo = "BDA-312 (P)", Paralelo = 2, Aula = "LAB2/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "3" },
+                new Horario { Id = 4, Dia = "Lunes", Hora = "10:00-11:45", Asignatura = "Álgebra I", Codigo = "ALG-111 (C)", Paralelo = 1, Aula = "607/Cap.50", Docente = "Maria Laura Huanca", Semestre = "1" },
+                new Horario { Id = 5, Dia = "Lunes", Hora = "10:00-11:45", Asignatura = "Ecuaciones Diferenciales", Codigo = "EDI-311 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Rómulo Roberto Verastegui", Semestre = "3" },
+                new Horario { Id = 6, Dia = "Lunes", Hora = "14:15-16:00", Asignatura = "Métodos Numéricos", Codigo = "MNU-411 (C)", Paralelo = 1, Aula = "305/Cap.50", Docente = "Juan Carlos Cuellar", Semestre = "4" },
+                new Horario { Id = 7, Dia = "Lunes", Hora = "16:00-17:45", Asignatura = "Análisis y Diseño II", Codigo = "ADI-412 (P)", Paralelo = 2, Aula = "609/Cap.50", Docente = "Genesis Danae Selaya Ticona", Semestre = "4" },
+                new Horario { Id = 8, Dia = "Lunes", Hora = "17:45-19:45", Asignatura = "Sistemas Operativos Móviles y Embebidos", Codigo = "SOM-511 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Omar Poma Laura", Semestre = "5" },
+                new Horario { Id = 9, Dia = "Lunes", Hora = "14:15-16:45", Asignatura = "Programación Gráfica y Multimedia I", Codigo = "PGM-611 (P)", Paralelo = 2, Aula = "LAB2/Cap.30", Docente = "Gabriel Alejandro Choque Callizaya", Semestre = "6" },
+                new Horario { Id = 10, Dia = "Lunes", Hora = "17:45-20:30", Asignatura = "Programación de Dispositivos Móviles", Codigo = "PDM-711 (P)", Paralelo = 1, Aula = "LAB1/Cap.28", Docente = "Milton Cayo Blanco", Semestre = "7" },
+                new Horario { Id = 11, Dia = "Lunes", Hora = "20:45-22:15", Asignatura = "Inteligencia Artificial", Codigo = "IAR-711 (P)", Paralelo = 1, Aula = "410/Cap.35", Docente = "Alvaro Pinto", Semestre = "7" },
+                new Horario { Id = 12, Dia = "Lunes", Hora = "19:00-21:30", Asignatura = "Realidad Aumentada y Virtual", Codigo = "RAV-911 (M)", Paralelo = 1, Aula = "608/Cap.20", Docente = "Gabriel Alejandro Choque Callizaya", Semestre = "9" },
+                new Horario { Id = 13, Dia = "Lunes", Hora = "19:00-21:30", Asignatura = "Automatización, Seguridad y Control", Codigo = "ASC-911 (MC)", Paralelo = 1, Aula = "706/Cap.20", Docente = "Jose Francisco Aranibar Ortiz", Semestre = "9" },
+
+                // ========== MARTES ==========
+                new Horario { Id = 14, Dia = "Martes", Hora = "07:30-10:00", Asignatura = "Programación I", Codigo = "PRO-111 (P)", Paralelo = 1, Aula = "LAB3/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "1" },
+                new Horario { Id = 15, Dia = "Martes", Hora = "07:30-09:00", Asignatura = "Inglés III", Codigo = "ING-313 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Docente No Definido", Semestre = "3" },
+                new Horario { Id = 16, Dia = "Martes", Hora = "10:00-11:45", Asignatura = "Informática de Sistemas y Ensamblaje", Codigo = "ISE-111 (P)", Paralelo = 1, Aula = "611/Cap.45", Docente = "Noemi Moller", Semestre = "1" },
+                new Horario { Id = 17, Dia = "Martes", Hora = "11:45-14:15", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 5, Aula = "LAB3/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "2" },
+                new Horario { Id = 18, Dia = "Martes", Hora = "11:45-14:15", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 6, Aula = "LAB1/Cap.28", Docente = "Sharon Lizbeth Castellon Tito", Semestre = "2" },
+                new Horario { Id = 19, Dia = "Martes", Hora = "13:30-16:00", Asignatura = "Microprocesadores y Microcontroladores", Codigo = "MMI-611 (P)", Paralelo = 1, Aula = "504/Cap.50", Docente = "Jose Francisco Aranibar Ortiz", Semestre = "6" },
+                new Horario { Id = 20, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Física II", Codigo = "FIS-212 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Luis Felipe Ferreira Saucedo", Semestre = "2" },
+                new Horario { Id = 21, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Física II", Codigo = "FIS-212 (C)", Paralelo = 2, Aula = "606/Cap.47", Docente = "Omar Poma Laura", Semestre = "2" },
+                new Horario { Id = 22, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Física II", Codigo = "FIS-212 (C)", Paralelo = 3, Aula = "702/Cap.45", Docente = "Galo Fabricio Melgar", Semestre = "2" },
+                new Horario { Id = 23, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Física II", Codigo = "FIS-212 (C)", Paralelo = 4, Aula = "607/Cap.50", Docente = "Juan Daniel Copacondo Mamani", Semestre = "2" },
+                new Horario { Id = 24, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Investigación Operativa II", Codigo = "IOP-812 (C)", Paralelo = 1, Aula = "509/Cap.45", Docente = "Junior Mauricio Peña Portillo", Semestre = "4" },
+                new Horario { Id = 25, Dia = "Martes", Hora = "14:15-16:00", Asignatura = "Investigación Operativa II", Codigo = "IOP-812 (C)", Paralelo = 2, Aula = "306/Cap.40", Docente = "Sharon Lizbeth Castellon Tito", Semestre = "4" },
+                new Horario { Id = 26, Dia = "Martes", Hora = "16:00-18:30", Asignatura = "Programación III", Codigo = "PRO-413 (P)", Paralelo = 1, Aula = "LAB3/Cap.30", Docente = "Luis Adolfo Alvarez", Semestre = "4" },
+                new Horario { Id = 27, Dia = "Martes", Hora = "16:00-18:30", Asignatura = "Programación III", Codigo = "PRO-413 (P)", Paralelo = 2, Aula = "LAB1/Cap.28", Docente = "Carlos Fernando Mendez Brun", Semestre = "4" },
+                new Horario { Id = 28, Dia = "Martes", Hora = "16:00-18:30", Asignatura = "Programación III", Codigo = "PRO-413 (P)", Paralelo = 3, Aula = "LAB2/Cap.30", Docente = "Edgar Crispin Fernandez", Semestre = "4" },
+                new Horario { Id = 29, Dia = "Martes", Hora = "16:00-18:30", Asignatura = "Programación de Sistemas Embebidos", Codigo = "PSE-611 (P)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Omar Poma Laura", Semestre = "6" },
+                new Horario { Id = 30, Dia = "Martes", Hora = "17:00-19:45", Asignatura = "Programación Gráfica y Multimedia II", Codigo = "PGM-712 (P)", Paralelo = 1, Aula = "CDS/Cap.32", Docente = "Gabriel Alejandro Choque Callizaya", Semestre = "7" },
+                new Horario { Id = 31, Dia = "Martes", Hora = "17:45-20:30", Asignatura = "Legislación Empresarial", Codigo = "LEM-211 (C)", Paralelo = 1, Aula = "603/Cap.44", Docente = "Juan Esteban Perez Caceres", Semestre = "8" },
+                new Horario { Id = 32, Dia = "Martes", Hora = "19:00-21:30", Asignatura = "Programación Avanzada", Codigo = "PAV-511 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Luis Adolfo Alvarez", Semestre = "5" },
+                new Horario { Id = 33, Dia = "Martes", Hora = "19:00-21:30", Asignatura = "Administración de Redes IoT", Codigo = "ARI-912 (M)", Paralelo = 1, Aula = "701/Cap.30", Docente = "Milton Cayo Blanco", Semestre = "9" },
+                new Horario { Id = 34, Dia = "Martes", Hora = "19:00-21:30", Asignatura = "Programación Avanzada de Sistemas Inteligentes", Codigo = "PAS-911 (M)", Paralelo = 1, Aula = "608/Cap.20", Docente = "Marcelo Fernando Condori", Semestre = "9" },
+                new Horario { Id = 35, Dia = "Martes", Hora = "19:45-22:15", Asignatura = "Testing, Quality Assurance", Codigo = "TQA-711 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Reynel Sanchez Chuquimia", Semestre = "7" },
+
+                // ========== MIÉRCOLES ==========
+                new Horario { Id = 36, Dia = "Miércoles", Hora = "07:30-10:00", Asignatura = "Administración General", Codigo = "AGE-111 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Maria Laura Huanca", Semestre = "1" },
+                new Horario { Id = 37, Dia = "Miércoles", Hora = "07:30-10:00", Asignatura = "Estructura de Datos", Codigo = "EDA-311 (P)", Paralelo = 1, Aula = "LAB3/Cap.30", Docente = "Luis Adolfo Alvarez", Semestre = "3" },
+                new Horario { Id = 38, Dia = "Miércoles", Hora = "07:30-10:00", Asignatura = "Estructura de Datos", Codigo = "EDA-311 (P)", Paralelo = 2, Aula = "LAB2/Cap.30", Docente = "Carlos Fernando Mendez Brun", Semestre = "3" },
+                new Horario { Id = 39, Dia = "Miércoles", Hora = "10:00-11:45", Asignatura = "Análisis y Diseño I", Codigo = "ADI-311 (P)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Genesis Danae Selaya Ticona", Semestre = "3" },
+                new Horario { Id = 40, Dia = "Miércoles", Hora = "10:00-12:30", Asignatura = "Cálculo I", Codigo = "CAL-111 (C)", Paralelo = 1, Aula = "610/Cap.50", Docente = "Galo Fabricio Melgar", Semestre = "1" },
+                new Horario { Id = 41, Dia = "Miércoles", Hora = "13:30-16:00", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 3, Aula = "LAB3/Cap.30", Docente = "Adhemar Hugo Ramirez Castellon", Semestre = "2" },
+                new Horario { Id = 42, Dia = "Miércoles", Hora = "13:30-16:00", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 4, Aula = "LAB2/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "2" },
+                new Horario { Id = 43, Dia = "Miércoles", Hora = "13:30-16:00", Asignatura = "Administración de Proyectos", Codigo = "APR-711 (C)", Paralelo = 1, Aula = "610/Cap.50", Docente = "Junior Mauricio Peña Portillo", Semestre = "6" },
+                new Horario { Id = 44, Dia = "Miércoles", Hora = "14:15-16:45", Asignatura = "Electrónica General", Codigo = "EGE-411 (P)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Jose Francisco Aranibar Ortiz", Semestre = "4" },
+                new Horario { Id = 45, Dia = "Miércoles", Hora = "16:00-18:30", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 3, Aula = "LAB3/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "2" },
+                new Horario { Id = 46, Dia = "Miércoles", Hora = "16:00-18:30", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 4, Aula = "LAB2/Cap.30", Docente = "Sharon Lizbeth Castellon Tito", Semestre = "2" },
+                new Horario { Id = 47, Dia = "Miércoles", Hora = "16:00-18:30", Asignatura = "Redes I", Codigo = "RED-611 (P)", Paralelo = 1, Aula = "LAB1/Cap.28", Docente = "Marcos Enrique Alcon", Semestre = "6" },
+                new Horario { Id = 48, Dia = "Miércoles", Hora = "16:00-18:30", Asignatura = "Redes I", Codigo = "RED-611 (P)", Paralelo = 2, Aula = "CDS/Cap.32", Docente = "Carlos Lorenzo Nina Choque", Semestre = "6" },
+                new Horario { Id = 49, Dia = "Miércoles", Hora = "17:00-18:30", Asignatura = "Análisis y Diseño II", Codigo = "ADI-412 (P)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Hilaria Adima Vasquez", Semestre = "4" },
+                new Horario { Id = 50, Dia = "Miércoles", Hora = "17:00-18:30", Asignatura = "Política y Gerencia Empresarial", Codigo = "PGE-711 (C)", Paralelo = 1, Aula = "315/Cap.40", Docente = "Rodrigo Hugo Avalos Quispe", Semestre = "7" },
+                new Horario { Id = 51, Dia = "Miércoles", Hora = "19:00-20:30", Asignatura = "Internet de las Cosas", Codigo = "ICO-811 (M)", Paralelo = 1, Aula = "AULA VIRTUAL/Cap.50", Docente = "Javier Mario Griffiths", Semestre = "8" },
+                new Horario { Id = 52, Dia = "Miércoles", Hora = "19:00-21:30", Asignatura = "Ingeniería de Software I", Codigo = "ISO-511 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Hilaria Adima Vasquez", Semestre = "5" },
+                new Horario { Id = 53, Dia = "Miércoles", Hora = "19:00-21:30", Asignatura = "Inteligencia Artificial, Machine Learning...", Codigo = "IAM-811 (M)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Alvaro Pinto", Semestre = "8" },
+                new Horario { Id = 54, Dia = "Miércoles", Hora = "19:00-21:30", Asignatura = "Big Data", Codigo = "BDA-911 (M)", Paralelo = 1, Aula = "CDS/Cap.32", Docente = "Enrique Alejandro Laurel", Semestre = "9" },
+                new Horario { Id = 55, Dia = "Miércoles", Hora = "19:00-21:30", Asignatura = "Ciencia de Datos", Codigo = "CDA-911 (M)", Paralelo = 1, Aula = "LAB1/Cap.28", Docente = "Nelson Cristhian Uruchi Quispe", Semestre = "9" },
+
+                // ========== JUEVES ==========
+                new Horario { Id = 56, Dia = "Jueves", Hora = "12:45-14:15", Asignatura = "Inglés II", Codigo = "ING-212 (C)", Paralelo = 1, Aula = "610/Cap.50", Docente = "Blanca Luz Guzman", Semestre = "2" },
+                new Horario { Id = 57, Dia = "Jueves", Hora = "12:45-14:15", Asignatura = "Inglés II", Codigo = "ING-212 (C)", Paralelo = 2, Aula = "609/Cap.50", Docente = "Edith Elba Baltazar", Semestre = "2" },
+                new Horario { Id = 58, Dia = "Jueves", Hora = "14:15-16:00", Asignatura = "Física II", Codigo = "FIS-212 (C)", Paralelo = 1, Aula = "610/Cap.50", Docente = "Luis Felipe Ferreira Saucedo", Semestre = "2" },
+                new Horario { Id = 59, Dia = "Jueves", Hora = "14:15-16:45", Asignatura = "Investigación Operativa II", Codigo = "IOP-812 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Junior Mauricio Peña Portillo", Semestre = "4" },
+                new Horario { Id = 60, Dia = "Jueves", Hora = "14:15-16:45", Asignatura = "Investigación Operativa II", Codigo = "IOP-812 (C)", Paralelo = 2, Aula = "306/Cap.40", Docente = "Sharon Lizbeth Castellon Tito", Semestre = "4" },
+                new Horario { Id = 61, Dia = "Jueves", Hora = "14:15-16:45", Asignatura = "Programación Gráfica y Multimedia I", Codigo = "PGM-611 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Gabriel Alejandro Choque Callizaya", Semestre = "6" },
+                new Horario { Id = 62, Dia = "Jueves", Hora = "16:00-17:45", Asignatura = "Álgebra II", Codigo = "ALG-212 (C)", Paralelo = 1, Aula = "607/Cap.50", Docente = "Maria Laura Huanca", Semestre = "2" },
+                new Horario { Id = 63, Dia = "Jueves", Hora = "16:00-17:45", Asignatura = "Álgebra II", Codigo = "ALG-212 (C)", Paralelo = 2, Aula = "605/Cap.46", Docente = "Galo Fabricio Melgar", Semestre = "2" },
+                new Horario { Id = 64, Dia = "Jueves", Hora = "16:00-17:45", Asignatura = "Álgebra II", Codigo = "ALG-212 (C)", Paralelo = 3, Aula = "606/Cap.47", Docente = "Yecid Pacifico Cazas Hidalgo", Semestre = "2" },
+                new Horario { Id = 65, Dia = "Jueves", Hora = "16:00-17:45", Asignatura = "Álgebra II", Codigo = "ALG-212 (C)", Paralelo = 4, Aula = "704/Cap.48", Docente = "Alejandra Aylin Vargas Gomez", Semestre = "2" },
+                new Horario { Id = 66, Dia = "Jueves", Hora = "16:00-18:30", Asignatura = "Proyecto Integrador Intermedio I", Codigo = "PII-511 (P)", Paralelo = 2, Aula = "307/Cap.40", Docente = "Luis Adolfo Alvarez", Semestre = "5" },
+                new Horario { Id = 67, Dia = "Jueves", Hora = "16:00-18:30", Asignatura = "Metodología de la Investigación", Codigo = "MIN-711 (C)", Paralelo = 1, Aula = "504/Cap.50", Docente = "Juan Mario Eguivar", Semestre = "8" },
+                new Horario { Id = 68, Dia = "Jueves", Hora = "17:00-18:30", Asignatura = "Sistemas Operativos", Codigo = "SOP-411 (P)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Luis Felipe Ferreira Saucedo", Semestre = "4" },
+                new Horario { Id = 69, Dia = "Jueves", Hora = "17:00-18:30", Asignatura = "Sistemas Operativos", Codigo = "SOP-411 (P)", Paralelo = 2, Aula = "305/Cap.50", Docente = "Christian Felipe Virreira Scholvin", Semestre = "4" },
+                new Horario { Id = 70, Dia = "Jueves", Hora = "17:00-19:45", Asignatura = "Proyecto Integrador Intermedio II", Codigo = "PII-612 (P)", Paralelo = 1, Aula = "410/Cap.35", Docente = "Juan Carlos Cuellar", Semestre = "6" },
+                new Horario { Id = 71, Dia = "Jueves", Hora = "17:00-19:45", Asignatura = "Proyecto Integrador Intermedio II", Codigo = "PII-612 (P)", Paralelo = 2, Aula = "B-5/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "6" },
+                new Horario { Id = 72, Dia = "Jueves", Hora = "19:00-21:30", Asignatura = "Sistemas Digitales", Codigo = "SDI-511 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Jose Francisco Aranibar Ortiz", Semestre = "5" },
+                new Horario { Id = 73, Dia = "Jueves", Hora = "19:00-21:30", Asignatura = "Auditoría Informática", Codigo = "AIN-811 (P)", Paralelo = 1, Aula = "707/Cap.36", Docente = "Edwin Yujra", Semestre = "8" },
+                new Horario { Id = 74, Dia = "Jueves", Hora = "19:00-21:30", Asignatura = "Inteligencia Artificial en Sistemas Embebidos", Codigo = "IAS-911 (M)", Paralelo = 1, Aula = "CDS/Cap.32", Docente = "Erwin Nelson Zabaleta", Semestre = "9" },
+                new Horario { Id = 75, Dia = "Jueves", Hora = "20:45-21:30", Asignatura = "Inglés IV", Codigo = "ING-414 (C)", Paralelo = 200, Aula = "VIRTUAL 20/Cap.55", Docente = "Eduardo Ruben Pinell", Semestre = "4" },
+
+                // ========== VIERNES ==========
+                new Horario { Id = 76, Dia = "Viernes", Hora = "07:30-10:00", Asignatura = "Programación I", Codigo = "PRO-111 (P)", Paralelo = 2, Aula = "LAB1/Cap.28", Docente = "Genesis Danae Selaya Ticona", Semestre = "1" },
+                new Horario { Id = 77, Dia = "Viernes", Hora = "07:30-09:00", Asignatura = "Electricidad y Magnetismo", Codigo = "EMA-311 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Alejandra Aylin Vargas Gomez", Semestre = "3" },
+                new Horario { Id = 78, Dia = "Viernes", Hora = "10:00-11:45", Asignatura = "Inglés I", Codigo = "ING-111 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Felipa Siñani", Semestre = "1" },
+                new Horario { Id = 79, Dia = "Viernes", Hora = "10:00-11:45", Asignatura = "Inglés I", Codigo = "ING-111 (C)", Paralelo = 2, Aula = "607/Cap.50", Docente = "Karen Claudia Calcina", Semestre = "1" },
+                new Horario { Id = 80, Dia = "Viernes", Hora = "10:00-11:45", Asignatura = "Inglés II", Codigo = "ING-212 (C)", Paralelo = 3, Aula = "Sin Aula", Docente = "Juan Pablo Lahore Andrade", Semestre = "2" },
+                new Horario { Id = 81, Dia = "Viernes", Hora = "11:45-14:15", Asignatura = "Probabilidad y Estadística", Codigo = "PES-211 (C)", Paralelo = 1, Aula = "607/Cap.50", Docente = "Yecid Pacifico Cazas Hidalgo", Semestre = "2" },
+                new Horario { Id = 82, Dia = "Viernes", Hora = "11:45-14:15", Asignatura = "Probabilidad y Estadística", Codigo = "PES-211 (C)", Paralelo = 2, Aula = "606/Cap.47", Docente = "Junior Mauricio Peña Portillo", Semestre = "2" },
+                new Horario { Id = 83, Dia = "Viernes", Hora = "11:45-14:15", Asignatura = "Probabilidad y Estadística", Codigo = "PES-211 (C)", Paralelo = 3, Aula = "211/Cap.48", Docente = "Juan Carlos Huayta Silvestre", Semestre = "2" },
+                new Horario { Id = 84, Dia = "Viernes", Hora = "11:45-14:15", Asignatura = "Probabilidad y Estadística", Codigo = "PES-211 (C)", Paralelo = 4, Aula = "704/Cap.48", Docente = "Genesis Danae Selaya Ticona", Semestre = "2" },
+                new Horario { Id = 85, Dia = "Viernes", Hora = "14:15-16:45", Asignatura = "Electrónica General", Codigo = "EGE-411 (P)", Paralelo = 2, Aula = "609/Cap.50", Docente = "Claudia Alejandra Mirabal", Semestre = "4" },
+                new Horario { Id = 86, Dia = "Viernes", Hora = "14:15-16:45", Asignatura = "Preparación y Evaluación de Proyectos", Codigo = "PEP-711 (C)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Ariel Naddir Aguilar Duran", Semestre = "5" },
+                new Horario { Id = 87, Dia = "Viernes", Hora = "14:15-16:45", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 5, Aula = "LAB3/Cap.30", Docente = "Adhemar Hugo Ramirez Castellon", Semestre = "2" },
+                new Horario { Id = 88, Dia = "Viernes", Hora = "14:15-16:45", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 6, Aula = "LAB2/Cap.30", Docente = "Genesis Danae Selaya Ticona", Semestre = "2" },
+                new Horario { Id = 89, Dia = "Viernes", Hora = "16:00-18:30", Asignatura = "Ingeniería de Software II", Codigo = "ISO-612 (P)", Paralelo = 1, Aula = "610/Cap.50", Docente = "Christian Felipe Virreira Scholvin", Semestre = "6" },
+                new Horario { Id = 90, Dia = "Viernes", Hora = "17:00-18:30", Asignatura = "Ingeniería de Sistemas", Codigo = "ISI-511 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Hilaria Adima Vasquez", Semestre = "5" },
+                new Horario { Id = 91, Dia = "Viernes", Hora = "17:00-18:30", Asignatura = "Métodos Numéricos", Codigo = "MNU-411 (C)", Paralelo = 2, Aula = "609/Cap.50", Docente = "Carlos Lorenzo Nina Choque", Semestre = "4" },
+                new Horario { Id = 92, Dia = "Viernes", Hora = "17:00-19:45", Asignatura = "Redes II", Codigo = "RED-712 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Marcos Enrique Alcon", Semestre = "7" },
+                new Horario { Id = 93, Dia = "Viernes", Hora = "19:00-20:30", Asignatura = "Minería de Datos", Codigo = "MDA-611 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Juan Gabriel Lazcano", Semestre = "6" },
+                new Horario { Id = 94, Dia = "Viernes", Hora = "19:00-20:30", Asignatura = "Minería de Datos", Codigo = "MDA-611 (P)", Paralelo = 2, Aula = "LAB1/Cap.28", Docente = "Nelson Cristhian Uruchi Quispe", Semestre = "6" },
+                new Horario { Id = 95, Dia = "Viernes", Hora = "19:00-21:30", Asignatura = "Proyecto Integrador Intermedio I", Codigo = "PII-511 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Christian Felipe Virreira Scholvin", Semestre = "5" },
+                new Horario { Id = 96, Dia = "Viernes", Hora = "19:00-21:30", Asignatura = "Proyecto Integrador Intermedio III", Codigo = "PII-713 (P)", Paralelo = 1, Aula = "410/Cap.35", Docente = "Juan Mario Eguivar", Semestre = "7" },
+                new Horario { Id = 97, Dia = "Viernes", Hora = "19:00-21:30", Asignatura = "Dirección y Liderazgo Creativo", Codigo = "DLC-711 (MC)", Paralelo = 1, Aula = "307/Cap.40", Docente = "Ariel Naddir Aguilar Duran", Semestre = "8" },
+                new Horario { Id = 98, Dia = "Viernes", Hora = "19:00-21:30", Asignatura = "Diseño de Interfaces Hombre-Máquina...", Codigo = "DIH-911 (M)", Paralelo = 1, Aula = "608/Cap.20", Docente = "Omar Poma Laura", Semestre = "9" },
+                new Horario { Id = 99, Dia = "Viernes", Hora = "19:00-21:30", Asignatura = "Proyecto Integrador Final", Codigo = "PIF-911 (P)", Paralelo = 1, Aula = "706/Cap.20", Docente = "Hilaria Adima Vasquez", Semestre = "9" },
+
+                // ========== SÁBADO ==========
+                new Horario { Id = 100, Dia = "Sábado", Hora = "07:30-10:00", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 1, Aula = "LAB3/Cap.30", Docente = "Adhemar Hugo Ramirez Castellon", Semestre = "2" },
+                new Horario { Id = 101, Dia = "Sábado", Hora = "07:30-10:00", Asignatura = "Base de Datos I", Codigo = "BDA-211 (P)", Paralelo = 2, Aula = "LAB1/Cap.28", Docente = "Carlos Fernando Mendez Brun", Semestre = "2" },
+                new Horario { Id = 102, Dia = "Sábado", Hora = "07:30-10:00", Asignatura = "Investigación Operativa I", Codigo = "IOP-711 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Juan Mario Eguivar", Semestre = "3" },
+                new Horario { Id = 103, Dia = "Sábado", Hora = "09:15-10:45", Asignatura = "Inglés IV", Codigo = "ING-414 (C)", Paralelo = 1, Aula = "305/Cap.50", Docente = "Felipa Siñani", Semestre = "4" },
+                new Horario { Id = 104, Dia = "Sábado", Hora = "09:15-10:45", Asignatura = "Inglés IV", Codigo = "ING-414 (C)", Paralelo = 2, Aula = "308/Cap.50", Docente = "Katherine Scarlett Castro", Semestre = "4" },
+                new Horario { Id = 105, Dia = "Sábado", Hora = "09:15-10:45", Asignatura = "Sistemas de Comunicaciones", Codigo = "SCO-511 (P)", Paralelo = 1, Aula = "611/Cap.45", Docente = "Marcelo Fernando Condori", Semestre = "5" },
+                new Horario { Id = 106, Dia = "Sábado", Hora = "10:00-11:45", Asignatura = "Electricidad y Magnetismo", Codigo = "EMA-311 (C)", Paralelo = 1, Aula = "609/Cap.50", Docente = "Alejandra Aylin Vargas Gomez", Semestre = "3" },
+                new Horario { Id = 107, Dia = "Sábado", Hora = "10:00-12:30", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 1, Aula = "LAB2/Cap.30", Docente = "Jose Camilo Tapia", Semestre = "2" },
+                new Horario { Id = 108, Dia = "Sábado", Hora = "10:00-12:30", Asignatura = "Programación II", Codigo = "PRO-212 (P)", Paralelo = 2, Aula = "LAB3/Cap.30", Docente = "Carlos Fernando Mendez Brun", Semestre = "2" },
+                new Horario { Id = 109, Dia = "Sábado", Hora = "10:00-12:30", Asignatura = "Seguridad Informática", Codigo = "SIN-811 (P)", Paralelo = 1, Aula = "306/Cap.40", Docente = "Alvaro Gabriel Coronel", Semestre = "8" },
+                new Horario { Id = 110, Dia = "Sábado", Hora = "15:15-16:00", Asignatura = "Inglés II", Codigo = "ING-212 (C)", Paralelo = 200, Aula = "VIRTUAL 20/Cap.55", Docente = "Eduardo Ruben Pinell", Semestre = "2" },
+                new Horario { Id = 111, Dia = "Sábado", Hora = "16:00-18:30", Asignatura = "Taller de Grado", Codigo = "TGR-911 (P)", Paralelo = 1, Aula = "VIRTUAL 1/Cap.55", Docente = "Noemi Moller", Semestre = "9" },
+                new Horario { Id = 112, Dia = "Sábado", Hora = "19:45-20:30", Asignatura = "Inglés I", Codigo = "ING-111 (C)", Paralelo = 200, Aula = "VIRTUAL 20/Cap.55", Docente = "Eduardo Ruben Pinell", Semestre = "1" },
+                new Horario { Id = 113, Dia = "Sábado", Hora = "20:45-22:15", Asignatura = "Práctica Profesional", Codigo = "PPR-811 (P)", Paralelo = 1, Aula = "VIRTUAL 1/Cap.55", Docente = "Noemi Moller", Semestre = "8" },
+                new Horario { Id = 114, Dia = "Sábado", Hora = "21:30-22:15", Asignatura = "Inglés III", Codigo = "ING-313 (C)", Paralelo = 200, Aula = "VIRTUAL 20/Cap.55", Docente = "Eduardo Ruben Pinell", Semestre = "3" },
+
+             };
+        }
+    }
+}

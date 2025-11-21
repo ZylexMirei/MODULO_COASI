@@ -1,0 +1,42 @@
+﻿<Window x:Class="ProyectoLoginOTP.Wpf.Ventanas.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Registrar Usuario" Height="591" Width="534"
+        Background="#FFF" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="REGISTRO" 
+                   FontSize="28" FontWeight="Bold" 
+                   Foreground="#FF9008" 
+                   HorizontalAlignment="Center" Margin="0,20,0,20"/>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" Margin="20">
+            <TextBlock Text="Nombre Completo" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtNombreCompleto" Margin="0,5,0,10" Padding="10"/>
+
+            <TextBlock Text="Usuario" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtUsuarioRegistro" Margin="0,5,0,10" Padding="10"/>
+
+            <TextBlock Text="Email" FontWeight="Bold" Foreground="Black"/>
+            <TextBox x:Name="txtEmailRegistro" Margin="0,5,0,10" Padding="10"/>
+
+            <TextBlock Text="Contraseña" FontWeight="Bold" Foreground="Black"/>
+            <PasswordBox x:Name="txtPasswordRegistro" Margin="0,5,0,15" Padding="10"/>
+
+            <Button Content="Registrarse"
+                    Click="BtnRegistrar_Click"
+                    Background="#FF9008"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Height="40"
+                    BorderThickness="0"
+                    Cursor="Hand"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

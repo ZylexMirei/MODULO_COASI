@@ -1,0 +1,869 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\frontendweb.esproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\eslint.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ACC5EE4-71FD-6FCD-B44F-B70C3F0C6865}|..\\FrontendWeb\\FrontendWeb.esproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\frontendweb\\src\\api\\http.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\start-all.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:start-all.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\package.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\models\\recuperatorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:models\\recuperatorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\models\\permiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:models\\permiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\controllers\\recuperatorioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:controllers\\recuperatorioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\controllers\\permisoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:controllers\\permisoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\proyectologinotp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:proyectologinotp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:models\\horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\BienvenidaWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\ControlAsistenciaWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RecuperacionWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Horario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.api\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C9F3B1-8BED-49A1-9A6D-180DB748A728}|ProyectoLoginOTP.Api.csproj|solutionrelative:services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F808DA7B-9F84-480B-A2F6-5EAF75D005A5}|..\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.wpf\\ventanas\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F808DA7B-9F84-480B-A2F6-5EAF75D005A5}|..\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.wpf\\ventanas\\otpwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F808DA7B-9F84-480B-A2F6-5EAF75D005A5}|..\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj|c:\\users\\stephanie\\onedrive\\escritorio\\programaci\u00F3n\\visual studio\\pruebita\\modulo_coasi\\proyectologinotp.wpf\\ventanas\\cambiopasswordwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "eslint.config.js",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\eslint.config.js",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\eslint.config.js",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\eslint.config.js",
+              "RelativeToolTip": "..\\FrontendWeb\\eslint.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-21T02:15:57.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrontendWeb.esproj.user",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\FrontendWeb.esproj.user",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\FrontendWeb.esproj.user",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\FrontendWeb.esproj.user",
+              "RelativeToolTip": "..\\FrontendWeb\\FrontendWeb.esproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-11-21T02:15:54.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CHANGELOG.md",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\CHANGELOG.md",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\CHANGELOG.md",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\CHANGELOG.md",
+              "RelativeToolTip": "..\\FrontendWeb\\CHANGELOG.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-21T02:16:00.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\.editorconfig",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\.editorconfig",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\.editorconfig",
+              "RelativeToolTip": "..\\FrontendWeb\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T02:16:36.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\README.md",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\README.md",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\README.md",
+              "RelativeToolTip": "..\\FrontendWeb\\README.md",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-21T02:16:29.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "vite.config.js",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\vite.config.js",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\vite.config.js",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\vite.config.js",
+              "RelativeToolTip": "..\\FrontendWeb\\vite.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-21T02:16:10.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\package.json",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\package.json",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\package.json",
+              "RelativeToolTip": "..\\FrontendWeb\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T02:16:01.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "http.js",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\src\\api\\http.js",
+              "RelativeDocumentMoniker": "..\\FrontendWeb\\src\\api\\http.js",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\FrontendWeb\\src\\api\\http.js",
+              "RelativeToolTip": "..\\FrontendWeb\\src\\api\\http.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-21T02:15:46.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "package.ps1",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\package.ps1",
+              "RelativeDocumentMoniker": "package.ps1",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\package.ps1",
+              "RelativeToolTip": "package.ps1",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T02:08:04.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CambioPasswordWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "RelativeToolTip": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:01:40.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "OtpWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml.cs",
+              "RelativeToolTip": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T02:01:40.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T02:20:21.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Start-All.ps1",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Start-All.ps1",
+              "RelativeDocumentMoniker": "Start-All.ps1",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Start-All.ps1",
+              "RelativeToolTip": "Start-All.ps1",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAB4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-19T23:43:12.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Services\\OtpService.cs",
+              "RelativeDocumentMoniker": "Services\\OtpService.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Services\\OtpService.cs",
+              "RelativeToolTip": "Services\\OtpService.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:18:22.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "..\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAFIBAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:35:35.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:39:54.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAKIBAAAAAAAAAAArwIgBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T22:43:57.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "RelativeToolTip": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAABZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:11:11.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ProyectoLoginOTP.Wpf.csproj",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj",
+              "RelativeToolTip": "..\\..\\..\\UNIDO CONTROL DE ASISTENCIA\\MODULO_COASI\\ProyectoLoginOTP.Wpf\\ProyectoLoginOTP.Wpf.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T22:47:31.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DocenteWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:00:29.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:54:56.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DocenteWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T01:57:29.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T12:36:18.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DirectorWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T02:16:46.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DirectorWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:59:41.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T01:55:06.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Recuperatorio.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Recuperatorio.cs",
+              "RelativeDocumentMoniker": "Models\\Recuperatorio.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Recuperatorio.cs",
+              "RelativeToolTip": "Models\\Recuperatorio.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwBoAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T15:15:25.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Permiso.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Permiso.cs",
+              "RelativeDocumentMoniker": "Models\\Permiso.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Permiso.cs",
+              "RelativeToolTip": "Models\\Permiso.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA6wAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:58:06.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA3wBMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:02:29.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RecuperatoriosController.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\RecuperatoriosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RecuperatoriosController.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\RecuperatoriosController.cs",
+              "RelativeToolTip": "Controllers\\RecuperatoriosController.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAmwP4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:03:22.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PermisosController.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\PermisosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PermisosController.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\PermisosController.cs",
+              "RelativeToolTip": "Controllers\\PermisosController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAmwNoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:02:57.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MateriasController.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\MateriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MateriasController.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\MateriasController.cs",
+              "RelativeToolTip": "Controllers\\MateriasController.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAA8wAABAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:51:38.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Materia.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Materia.cs",
+              "ToolTip": "C:\\Users\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Materia.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\DELL LATITUDE 3590\\Downloads\\LoginProgra (5)\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Materia.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T01:53:32.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:28:25.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Services\\ApiClient.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T15:46:21.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T15:41:16.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DocenteWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:21:06.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAH8CAAAAAAAAAIBZwIQCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:28:38.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProyectoLoginOTP.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\ProyectoLoginOTP.Api.csproj",
+              "RelativeDocumentMoniker": "ProyectoLoginOTP.Api.csproj",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\ProyectoLoginOTP.Api.csproj",
+              "RelativeToolTip": "ProyectoLoginOTP.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T15:15:24.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:35:18.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T14:19:31.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T20:40:21.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DocenteWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DocenteWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T20:35:42.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RegisterWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:40:45.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BienvenidaWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\BienvenidaWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\BienvenidaWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T01:17:59.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwBYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:13:21.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OtpWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\OtpWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T15:41:07.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CambioPasswordWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T15:40:49.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CambioPasswordWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\CambioPasswordWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T15:40:01.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T14:52:01.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ControlAsistenciaWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\ControlAsistenciaWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\ControlAsistenciaWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T13:43:44.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DirectorWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\DirectorWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T13:43:35.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RecuperacionWindow.xaml",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RecuperacionWindow.xaml",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Ventanas\\RecuperacionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T13:43:18.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AsistenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\AsistenciasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AsistenciasController.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Controllers\\AsistenciasController.cs",
+              "RelativeToolTip": "Controllers\\AsistenciasController.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAABRwG4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:15:24.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Horario.cs",
+              "DocumentMoniker": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Horario.cs",
+              "RelativeDocumentMoniker": "Models\\Horario.cs",
+              "ToolTip": "C:\\Users\\Stephanie\\OneDrive\\Escritorio\\Programaci\u00F3n\\VISUAL STUDIO\\pruebita\\MODULO_COASI\\ProyectoLoginOTP.Api\\Models\\Horario.cs",
+              "RelativeToolTip": "Models\\Horario.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwBoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:01:58.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Horario.cs",
+              "DocumentMoniker": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Horario.cs",
+              "ToolTip": "D:\\LoginProgra\\ProyectoLoginOTP.Wpf\\Models\\Horario.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T12:00:50.385Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+﻿using System;
+using System.Collections.Concurrent;
+using System.Linq;
+
+namespace ProyectoLoginOTP.Api.Services
+{
+    public class OtpService
+    {
+        private readonly ConcurrentDictionary<string, (string Otp, DateTime Expiry)> _storage = new();
+
+        public string GenerateOtp(string email)
+        {
+            var otp = new Random().Next(100000, 999999).ToString();
+            _storage[email] = (otp, DateTime.Now.AddMinutes(10));
+            Console.WriteLine($"🔐 OTP NUMÉRICO GENERADO: {email} -> {otp} (expira {DateTime.Now.AddMinutes(10)})");
+            return otp;
+        }
+
+        // Nuevo: OTP alfanumérico para recuperación (más seguro y con más tiempo)
+        public string GenerateAlphaOtp(string email, int length = 8)
+        {
+            const string chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789abcdefghjkmnpqrstuvwxyz";
+            var rnd = new Random();
+            var otp = new string(Enumerable.Range(0, length).Select(_ => chars[rnd.Next(chars.Length)]).ToArray());
+            _storage[email] = (otp, DateTime.Now.AddMinutes(20));
+            Console.WriteLine($"🔐 OTP ALFA GENERADO: {email} -> {otp} (expira {DateTime.Now.AddMinutes(20)})");
+            return otp;
+        }
+
+        public bool VerifyOtp(string email, string otp)
+        {
+            Console.WriteLine($"🔍 VERIFICANDO OTP: {email} -> {otp}");
+            if (_storage.TryGetValue(email, out var data))
+            {
+                if (DateTime.Now <= data.Expiry && data.Otp == otp)
+                {
+                    _storage.TryRemove(email, out _);
+                    Console.WriteLine("✅ OTP VÁLIDO - Removido");
+                    return true;
+                }
+            }
+            Console.WriteLine("❌ OTP INVÁLIDO");
+            return false;
+        }
+    }
+}
